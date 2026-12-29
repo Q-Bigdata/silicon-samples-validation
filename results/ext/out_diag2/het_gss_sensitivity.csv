@@ -1,0 +1,66 @@
+model,variant,n,ratio
+gpt-6.2-sol,all 15 groups,165,2.667425183522058
+gpt-6.2-sol,non-redundant groups,99,2.6053911140308643
+gpt-6.2-sol,omit spend:spac,150,2.6426780740138787
+gpt-6.2-sol,omit spend:envir,150,2.6529237431704096
+gpt-6.2-sol,omit spend:heal,150,2.695629501119028
+gpt-6.2-sol,omit spend:city,150,2.7620177187022614
+gpt-6.2-sol,omit spend:crime,150,2.838040199100542
+gpt-6.2-sol,omit spend:drug,150,2.6733957338582806
+gpt-6.2-sol,omit spend:educ,150,2.6586419335091036
+gpt-6.2-sol,omit spend:race,150,2.6736759853927707
+gpt-6.2-sol,omit spend:arms,150,2.7585732227246105
+gpt-6.2-sol,omit spend:aid,150,2.705410051153783
+gpt-6.2-sol,omit spend:fare,150,2.142284005354572
+gpt-6.1-terra,all 15 groups,165,2.522574511572329
+gpt-6.1-terra,non-redundant groups,99,2.5153119407880395
+gpt-6.1-terra,omit spend:spac,150,2.4920661114683194
+gpt-6.1-terra,omit spend:envir,150,2.497796134128858
+gpt-6.1-terra,omit spend:heal,150,2.552822322592943
+gpt-6.1-terra,omit spend:city,150,2.6144270268390746
+gpt-6.1-terra,omit spend:crime,150,2.6054289691157937
+gpt-6.1-terra,omit spend:drug,150,2.458984252329382
+gpt-6.1-terra,omit spend:educ,150,2.5149632949942555
+gpt-6.1-terra,omit spend:race,150,2.4416723389037966
+gpt-6.1-terra,omit spend:arms,150,2.619262782322074
+gpt-6.1-terra,omit spend:aid,150,2.554713555828826
+gpt-6.1-terra,omit spend:fare,150,2.3717001444067884
+gpt-6-luna,all 15 groups,165,2.8379334552238484
+gpt-6-luna,non-redundant groups,99,2.4306096370495784
+gpt-6-luna,omit spend:spac,150,2.811815280391912
+gpt-6-luna,omit spend:envir,150,2.8198381149802474
+gpt-6-luna,omit spend:heal,150,2.875696958383416
+gpt-6-luna,omit spend:city,150,2.6142787306124644
+gpt-6-luna,omit spend:crime,150,3.3399482991345195
+gpt-6-luna,omit spend:drug,150,2.9805442824680193
+gpt-6-luna,omit spend:educ,150,2.813713153425175
+gpt-6-luna,omit spend:race,150,2.641602645241046
+gpt-6-luna,omit spend:arms,150,2.926510984596685
+gpt-6-luna,omit spend:aid,150,2.8436199362837695
+gpt-6-luna,omit spend:fare,150,2.5961294929464036
+gemini-4-neon,all 15 groups,165,2.6662242141779986
+gemini-4-neon,non-redundant groups,99,2.6005904514751874
+gemini-4-neon,omit spend:spac,150,2.6451153255750204
+gemini-4-neon,omit spend:envir,150,2.6467560532031658
+gemini-4-neon,omit spend:heal,150,2.6991958574428354
+gemini-4-neon,omit spend:city,150,2.727340340561161
+gemini-4-neon,omit spend:crime,150,2.7518665505947943
+gemini-4-neon,omit spend:drug,150,2.6938820906963103
+gemini-4-neon,omit spend:educ,150,2.658192565125006
+gemini-4-neon,omit spend:race,150,2.6511865030406816
+gemini-4-neon,omit spend:arms,150,2.7688596119548254
+gemini-4-neon,omit spend:aid,150,2.7087385184386314
+gemini-4-neon,omit spend:fare,150,2.2691499128468835
+gemini-4-hydrogen,all 15 groups,165,2.530534872692064
+gemini-4-hydrogen,non-redundant groups,99,2.4278930218529644
+gemini-4-hydrogen,omit spend:spac,150,2.5125842653758776
+gemini-4-hydrogen,omit spend:envir,150,2.5123037250303675
+gemini-4-hydrogen,omit spend:heal,150,2.5623151096488943
+gemini-4-hydrogen,omit spend:city,150,2.599692166121669
+gemini-4-hydrogen,omit spend:crime,150,2.414571619194934
+gemini-4-hydrogen,omit spend:drug,150,2.4597402450448076
+gemini-4-hydrogen,omit spend:educ,150,2.523579615978479
+gemini-4-hydrogen,omit spend:race,150,2.482980896710833
+gemini-4-hydrogen,omit spend:arms,150,2.6228702956079584
+gemini-4-hydrogen,omit spend:aid,150,2.568836701937702
+gemini-4-hydrogen,omit spend:fare,150,2.5344986355853543

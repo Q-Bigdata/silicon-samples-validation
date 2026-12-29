@@ -1,0 +1,17 @@
+model,cond,n,unusable
+claude-sonnet-4-5-20250929,1,265,0
+claude-sonnet-4-5-20250929,2,265,0
+claude-sonnet-4-5-20250929,3,265,0
+claude-sonnet-4-5-20250929,4,265,0
+claude-haiku-5-5,1,265,43
+claude-haiku-5-5,2,265,45
+claude-haiku-5-5,3,265,3
+claude-haiku-5-5,4,265,13
+claude-sonnet-5-5,1,265,0
+claude-sonnet-5-5,2,265,1
+claude-sonnet-5-5,3,265,0
+claude-sonnet-5-5,4,265,0
+claude-opus-5-5,1,265,0
+claude-opus-5-5,2,265,0
+claude-opus-5-5,3,265,0
+claude-opus-5-5,4,265,0

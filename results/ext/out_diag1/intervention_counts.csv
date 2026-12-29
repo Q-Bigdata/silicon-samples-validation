@@ -1,0 +1,6 @@
+model,party,race,sex,educ
+gpt-6.2-sol,243,242,300,272
+gpt-6.1-terra,243,242,300,272
+gpt-6-luna,243,242,300,272
+gemini-4-neon,243,242,300,272
+gemini-4-hydrogen,243,242,300,272

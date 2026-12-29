@@ -1,0 +1,25 @@
+model,variant,n,skill
+gpt-6.2-sol,main (undefined dropped),71,-0.1875717656500986
+gpt-6.2-sol,GSS restricted to 15 pairs defined in every model,56,-1.7367873730460621
+gpt-6.2-sol,gss only,15,0.818306846544245
+gpt-6.2-sol,ml1 only,56,-1.7367873730460621
+gpt-6.1-terra,main (undefined dropped),71,-0.14150161689853147
+gpt-6.1-terra,GSS restricted to 15 pairs defined in every model,56,-1.5454302359810912
+gpt-6.1-terra,gss only,15,0.770044693531678
+gpt-6.1-terra,ml1 only,56,-1.5454302359810912
+gpt-6-luna,main (undefined dropped),71,0.22164727133304984
+gpt-6-luna,GSS restricted to 15 pairs defined in every model,56,-0.7054974015807136
+gpt-6-luna,gss only,15,0.823626100129804
+gpt-6-luna,ml1 only,56,-0.7054974015807136
+gemini-4-neon,main (undefined dropped),71,-0.22036250117023415
+gemini-4-neon,GSS restricted to 15 pairs defined in every model,56,-1.9135964032097297
+gemini-4-neon,gss only,15,0.8790246721663069
+gemini-4-neon,ml1 only,56,-1.9135964032097297
+gemini-4-hydrogen,main (undefined dropped),71,-0.26804531065176795
+gemini-4-hydrogen,GSS restricted to 15 pairs defined in every model,56,-2.0242398263478343
+gemini-4-hydrogen,gss only,15,0.8722210885236001
+gemini-4-hydrogen,ml1 only,56,-2.0242398263478343
+pooled,main (undefined dropped),355,-0.11916678460751662
+pooled,GSS restricted to 15 pairs defined in every model,280,-1.5851102480330868
+pooled,gss only,75,0.8326446801791267
+pooled,ml1 only,280,-1.5851102480330868

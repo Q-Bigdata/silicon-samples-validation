@@ -1,0 +1,127 @@
+{
+ "share_e_zero_by_rung": {
+  "0": 0.08172043010752689,
+  "2": 0.08888888888888889,
+  "3": 0.4035190615835777,
+  "4": 0.01971830985915493,
+  "5": 0.3125,
+  "6": 0.2611111111111111
+ },
+ "framing_complete_personas": {
+  "gpt-6.2-sol": 265,
+  "gpt-6.1-terra": 265,
+  "gpt-6-luna": 265,
+  "gemini-4-neon": 260,
+  "gemini-4-hydrogen": 265
+ },
+ "rung0_pattern_by_study": [
+  {
+   "model": "gpt-6.2-sol",
+   "study": "gss",
+   "skill": 0.6928212430624401,
+   "r_pattern": 0.9477675961654444
+  },
+  {
+   "model": "gpt-6.1-terra",
+   "study": "gss",
+   "skill": 0.6785256828417745,
+   "r_pattern": 0.96071591016598
+  },
+  {
+   "model": "gpt-6-luna",
+   "study": "gss",
+   "skill": 0.7391754264582076,
+   "r_pattern": 0.94913805015414
+  },
+  {
+   "model": "gemini-4-neon",
+   "study": "gss",
+   "skill": 0.7110776141561502,
+   "r_pattern": 0.9604682773019596
+  },
+  {
+   "model": "gemini-4-hydrogen",
+   "study": "gss",
+   "skill": 0.7526554580978281,
+   "r_pattern": 0.9630472805303216
+  },
+  {
+   "model": "pooled",
+   "study": "gss",
+   "skill": 0.7148510849232799,
+   "r_pattern": 0.9556531682179104
+  },
+  {
+   "model": "gpt-6.2-sol",
+   "study": "ml1",
+   "skill": 0.5415861074224005,
+   "r_pattern": 0.99615603934249
+  },
+  {
+   "model": "gpt-6.1-terra",
+   "study": "ml1",
+   "skill": 0.5147069560800492,
+   "r_pattern": 0.9960083548121031
+  },
+  {
+   "model": "gpt-6-luna",
+   "study": "ml1",
+   "skill": 0.4368488217467764,
+   "r_pattern": 0.9953103922459676
+  },
+  {
+   "model": "gemini-4-neon",
+   "study": "ml1",
+   "skill": 0.7113342991156655,
+   "r_pattern": 0.9975774064281984
+  },
+  {
+   "model": "gemini-4-hydrogen",
+   "study": "ml1",
+   "skill": 0.6621221213108244,
+   "r_pattern": 0.9971616357824644
+  },
+  {
+   "model": "pooled",
+   "study": "ml1",
+   "skill": 0.5733196611351432,
+   "r_pattern": 0.996421827856727
+  },
+  {
+   "model": "gpt-6.2-sol",
+   "study": "fr",
+   "skill": 0.6435125999814392,
+   "r_pattern": 0.9879920124005974
+  },
+  {
+   "model": "gpt-6.1-terra",
+   "study": "fr",
+   "skill": 0.5581742994969658,
+   "r_pattern": 0.87983338118809
+  },
+  {
+   "model": "gpt-6-luna",
+   "study": "fr",
+   "skill": 0.6022942931802053,
+   "r_pattern": 0.9753717459402056
+  },
+  {
+   "model": "gemini-4-neon",
+   "study": "fr",
+   "skill": 0.8020480068927642,
+   "r_pattern": 0.9798611834107884
+  },
+  {
+   "model": "gemini-4-hydrogen",
+   "study": "fr",
+   "skill": 0.7873597178491483,
+   "r_pattern": 0.9829511090897072
+  },
+  {
+   "model": "pooled",
+   "study": "fr",
+   "skill": 0.6786777834801045,
+   "r_pattern": 0.9545253867066992
+  }
+ ]
+}

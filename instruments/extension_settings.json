@@ -1,0 +1,24 @@
+{
+ "gpt-6.2-sol": {
+  "reasoning": "low",
+  "note": "lowest effort accepted ('none' and 'minimal' rejected)"
+ },
+ "gpt-6.1-terra": {
+  "reasoning": "none"
+ },
+ "gpt-6-luna": {
+  "reasoning": "none"
+ },
+ "gemini-4-neon": {
+  "thinking": {
+   "thinkingBudget": 0
+  },
+  "note": "thinkingBudget 0 is the lowest request accepted; on full prompts both models still produce about 500-1,300 thought tokens, and thinkingLevel low or budget 128 gave similar counts in a 4-prompt check"
+ },
+ "gemini-4-hydrogen": {
+  "thinking": {
+   "thinkingBudget": 0
+  },
+  "note": "thinkingBudget 0 is the lowest request accepted; on full prompts both models still produce about 500-1,300 thought tokens, and thinkingLevel low or budget 128 gave similar counts in a 4-prompt check"
+ }
+}

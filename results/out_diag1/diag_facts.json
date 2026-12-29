@@ -1,0 +1,108 @@
+{
+ "share_e_zero_by_rung": {
+  "0": 0.07526881720430108,
+  "2": 0.12962962962962962,
+  "3": 0.4142228739002933,
+  "4": 0.05517241379310345,
+  "5": 0.40625,
+  "6": 0.2638888888888889
+ },
+ "framing_complete_personas": {
+  "claude-sonnet-4-5-20250929": 265,
+  "claude-haiku-5-5": 176,
+  "claude-sonnet-5-5": 264,
+  "claude-opus-5-5": 265
+ },
+ "rung0_pattern_by_study": [
+  {
+   "model": "claude-sonnet-4-5-20250929",
+   "study": "gss",
+   "skill": 0.530061243669941,
+   "r_pattern": 0.9453710834822175
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "study": "gss",
+   "skill": 0.1837307305137338,
+   "r_pattern": 0.8656611144418734
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "study": "gss",
+   "skill": 0.5946014820164013,
+   "r_pattern": 0.9515142135134104
+  },
+  {
+   "model": "claude-opus-5-5",
+   "study": "gss",
+   "skill": 0.7285529211354071,
+   "r_pattern": 0.9620393879245104
+  },
+  {
+   "model": "pooled",
+   "study": "gss",
+   "skill": 0.5092365943338706,
+   "r_pattern": 0.9287683866978969
+  },
+  {
+   "model": "claude-sonnet-4-5-20250929",
+   "study": "ml1",
+   "skill": 0.5056465052255008,
+   "r_pattern": 0.995887571978393
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "study": "ml1",
+   "skill": 0.4549314654286266,
+   "r_pattern": 0.9955478537757002
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "study": "ml1",
+   "skill": 0.6222162124634028,
+   "r_pattern": 0.996836873333928
+  },
+  {
+   "model": "claude-opus-5-5",
+   "study": "ml1",
+   "skill": 0.6452186157795151,
+   "r_pattern": 0.9970070036422236
+  },
+  {
+   "model": "pooled",
+   "study": "ml1",
+   "skill": 0.5570031997242613,
+   "r_pattern": 0.9962922571481762
+  },
+  {
+   "model": "claude-sonnet-4-5-20250929",
+   "study": "fr",
+   "skill": 0.8799788190770172,
+   "r_pattern": 0.988923185003176
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "study": "fr",
+   "skill": 0.6090804951430371,
+   "r_pattern": 0.9073859572074404
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "study": "fr",
+   "skill": 0.7371186081598309,
+   "r_pattern": 0.98305001305367
+  },
+  {
+   "model": "claude-opus-5-5",
+   "study": "fr",
+   "skill": 0.8876763701231183,
+   "r_pattern": 0.9910107324145444
+  },
+  {
+   "model": "pooled",
+   "study": "fr",
+   "skill": 0.7784635731257508,
+   "r_pattern": 0.9534680144454384
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.env
+results/figs/
+results/si_tables_rev/
+/out/
+/out_rev/
+/out_rev2/
+/ext_run/

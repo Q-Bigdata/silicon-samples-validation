@@ -1,0 +1,33 @@
+\begin{table}[H]
+\centering
+\caption{Response accounting by model and study. Jobs are planned calls; replies are calls that returned text; parsed sessions yielded a complete JSON object (17,668 total, of which 17,648 met the 80\% valid-answer threshold for analysis; 11 Opus 5.5 GSS and 9 persona-edit sessions spelled out Yes/No on abortion items and fell below 80\%); strict sessions contain exactly one valid JSON object with no outside text (17,536 total; primary analyses decode the first complete object). Thinking: replies containing an extended-thinking block (Sonnet 5.5 and Opus 5.5 do not accept a disabled setting). Served: the model identifier returned by the interface. Totals: 17,940 jobs, 17,801 replies, 17,668 parsed sessions, 17,536 strict single-object sessions.}\label{tab:quality}
+{\scriptsize
+\begin{adjustbox}{max width=\textwidth, max totalheight=0.8\textheight}
+\begin{tabular}{llrrrrrrl}
+\toprule
+Model & Study & Jobs & Replies & Parsed & Strict & Thinking & Parsed \% & Served \\
+\midrule
+Sonnet 4.5 & GSS & 1,400 & 1,400 & 1,400 & 1,400 & 0 & 100.0 & \texttt{claude-sonnet-4-5-20250929} \\
+Sonnet 4.5 & Persona edits & 1,225 & 1,225 & 1,225 & 1,225 & 0 & 100.0 & \texttt{claude-sonnet-4-5-20250929} \\
+Sonnet 4.5 & ML1 & 800 & 661 & 660 & 660 & 0 & 82.5 & \texttt{claude-sonnet-4-5-20250929} \\
+Sonnet 4.5 & Framing & 1,060 & 1,060 & 1,060 & 1,060 & 0 & 100.0 & \texttt{claude-sonnet-4-5-20250929} \\
+\midrule
+Haiku 5.5 & GSS & 1,400 & 1,400 & 1,400 & 1,400 & 0 & 100.0 & \texttt{claude-haiku-5-5} \\
+Haiku 5.5 & Persona edits & 1,225 & 1,225 & 1,225 & 1,225 & 0 & 100.0 & \texttt{claude-haiku-5-5} \\
+Haiku 5.5 & ML1 & 800 & 800 & 791 & 791 & 0 & 98.9 & \texttt{claude-haiku-5-5} \\
+Haiku 5.5 & Framing & 1,060 & 1,060 & 956 & 952 & 0 & 90.2 & \texttt{claude-haiku-5-5} \\
+\midrule
+Sonnet 5.5 & GSS & 1,400 & 1,400 & 1,398 & 1,398 & 3 & 99.9 & \texttt{claude-sonnet-5-5} \\
+Sonnet 5.5 & Persona edits & 1,225 & 1,225 & 1,223 & 1,221 & 23 & 99.8 & \texttt{claude-sonnet-5-5} \\
+Sonnet 5.5 & ML1 & 800 & 800 & 797 & 789 & 14 & 99.6 & \texttt{claude-sonnet-5-5} \\
+Sonnet 5.5 & Framing & 1,060 & 1,060 & 1,059 & 1,059 & 41 & 99.9 & \texttt{claude-sonnet-5-5} \\
+\midrule
+Opus 5.5 & GSS & 1,400 & 1,400 & 1,399 & 1,335 & 52 & 99.9 & \texttt{claude-opus-5-5} \\
+Opus 5.5 & Persona edits & 1,225 & 1,225 & 1,215 & 1,161 & 139 & 99.2 & \texttt{claude-opus-5-5} \\
+Opus 5.5 & ML1 & 800 & 800 & 800 & 800 & 73 & 100.0 & \texttt{claude-opus-5-5} \\
+Opus 5.5 & Framing & 1,060 & 1,060 & 1,060 & 1,060 & 108 & 100.0 & \texttt{claude-opus-5-5} \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+}
+\end{table}

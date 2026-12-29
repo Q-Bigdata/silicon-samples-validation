@@ -1,0 +1,27 @@
+\begin{table}[H]
+\centering
+\caption{Prediction-powered inference (PPI). Median asymptotic gain $1/(1-\rho^2)$, the ratio of the human-only to the PPI variance with unlimited silicon data, and in parentheses the finite-sample gain $1/(1-0.7\rho^2)$ for a 30\%/70\% split of a fixed budget between labelled and unlabelled units. $\rho$ is the within-arm correlation of the human answer with the silicon twin's answer (R0, R2) or of the corresponding influence functions (R3--R6). Attribute model: the same gain when the silicon answer is replaced by a five-fold cross-fitted linear prediction of the human answer from the persona attributes. These gains assume the identifying assumptions of each target hold; PPI cannot remove, for example, mediator--outcome confounding at R5.}\label{tab:ppi}
+{\tiny
+\begin{adjustbox}{max width=\textwidth, max totalheight=0.8\textheight}
+\begin{tabular}{llrllll}
+\toprule
+Study & Target & Attribute model & Sonnet 4.5 & Haiku 5.5 & Sonnet 5.5 & Opus 5.5 \\
+\midrule
+GSS & R0 & 1.148 & 1.051 (1.035) & 1.013 (1.009) & 1.059 (1.041) & 1.088 (1.060) \\
+ & R2 & 1.129 & 1.048 (1.033) & 1.008 (1.005) & 1.054 (1.037) & 1.072 (1.050) \\
+ML1 & R0 & 1.044 & 1.014 (1.009) & 1.010 (1.007) & 1.014 (1.010) & 1.020 (1.014) \\
+ & R2 & 1.034 & 1.004 (1.003) & 1.003 (1.002) & 1.005 (1.004) & 1.006 (1.004) \\
+Framing & R0 & 1.024 & 1.014 (1.010) & 1.042 (1.029) & 1.057 (1.039) & 1.049 (1.034) \\
+ & R2 & 1.007 & 1.009 (1.006) & 1.008 (1.006) & 1.032 (1.022) & 1.042 (1.029) \\
+All & R0 & 1.064 & 1.023 (1.016) & 1.015 (1.010) & 1.040 (1.028) & 1.052 (1.036) \\
+ & R2 & 1.057 & 1.009 (1.006) & 1.006 (1.004) & 1.017 (1.012) & 1.028 (1.020) \\
+\midrule
+All & R3 & -- & 1.010 (1.007) & 1.005 (1.004) & 1.016 (1.011) & 1.029 (1.020) \\
+All & R4 & -- & 1.002 (1.001) & 1.002 (1.001) & 1.003 (1.002) & 1.007 (1.005) \\
+All & R5 & -- & 1.002 (1.002) & 1.002 (1.001) & 1.003 (1.002) & 1.003 (1.002) \\
+All & R6 & -- & 1.004 (1.003) & 1.003 (1.002) & 1.004 (1.003) & 1.009 (1.006) \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+}
+\end{table}

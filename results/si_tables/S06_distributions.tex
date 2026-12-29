@@ -1,0 +1,38 @@
+\begin{table}[H]
+\centering
+\caption{Answer distributions (R0). TVD: mean total variation distance between silicon and human answer distributions over item-by-arm cells; uniform: TVD between the human distribution and a uniform distribution over the response options (for continuous ML1 outcomes, deciles of the human distribution); floor: expected TVD between two human samples of the realized sizes (multinomial draws). Beats uniform: share of cells where the silicon distribution is closer. SD ratio: median silicon/human standard deviation; compressed: share of cells with a smaller silicon SD. Exact: agreement between each persona and its own source respondent, and after shuffling personas within cell. $r$: correlation of midpoint-centred, human-SD-scaled means.}\label{tab:dist}
+{\tiny
+\begin{adjustbox}{max width=\textwidth, max totalheight=0.8\textheight}
+\begin{tabular}{llrrrrrrrrrr}
+\toprule
+Model & Study & Cells & TVD & Uniform & Floor & Beats unif. (\%) & SD ratio & Compr. (\%) & Exact & Shuffled & $r$ \\
+\midrule
+Sonnet 4.5 & GSS & 29 & 0.21 & 0.21 & 0.04 & 52 & 0.70 & 90 & 0.59 & 0.52 & 0.95 \\
+ & ML1 & 40 & 0.48 & 0.22 & 0.07 & 22 & 0.51 & 98 & 0.34 & 0.31 & 0.58 \\
+ & Framing & 24 & 0.35 & 0.26 & 0.08 & 29 & 0.56 & 92 & 0.54 & 0.53 & 0.94 \\
+ & All & 93 & 0.36 & 0.23 & 0.06 & 33 & 0.55 & 94 & 0.48 & 0.44 & 0.78 \\
+\midrule
+Haiku 5.5 & GSS & 29 & 0.30 & 0.21 & 0.04 & 41 & 0.60 & 76 & 0.54 & 0.52 & 0.85 \\
+ & ML1 & 40 & 0.47 & 0.22 & 0.07 & 10 & 0.52 & 92 & 0.30 & 0.29 & 0.53 \\
+ & Framing & 24 & 0.33 & 0.26 & 0.08 & 50 & 0.58 & 75 & 0.58 & 0.51 & 0.87 \\
+ & All & 93 & 0.38 & 0.23 & 0.06 & 30 & 0.58 & 83 & 0.46 & 0.43 & 0.72 \\
+\midrule
+Sonnet 5.5 & GSS & 29 & 0.21 & 0.21 & 0.04 & 41 & 0.66 & 97 & 0.59 & 0.53 & 0.95 \\
+ & ML1 & 40 & 0.45 & 0.22 & 0.07 & 18 & 0.41 & 95 & 0.36 & 0.34 & 0.75 \\
+ & Framing & 24 & 0.39 & 0.26 & 0.08 & 33 & 0.47 & 100 & 0.57 & 0.56 & 0.93 \\
+ & All & 93 & 0.36 & 0.23 & 0.06 & 29 & 0.49 & 97 & 0.50 & 0.46 & 0.84 \\
+\midrule
+Opus 5.5 & GSS & 29 & 0.18 & 0.21 & 0.04 & 62 & 0.71 & 93 & 0.61 & 0.52 & 0.97 \\
+ & ML1 & 40 & 0.45 & 0.22 & 0.06 & 22 & 0.41 & 100 & 0.37 & 0.34 & 0.77 \\
+ & Framing & 24 & 0.35 & 0.26 & 0.08 & 42 & 0.48 & 100 & 0.57 & 0.55 & 0.95 \\
+ & All & 93 & 0.34 & 0.23 & 0.06 & 40 & 0.51 & 98 & 0.51 & 0.46 & 0.87 \\
+\midrule
+Pooled & GSS & 116 & 0.22 & 0.21 & 0.04 & 49 & 0.67 & 89 & -- & -- & 0.92 \\
+ & ML1 & 160 & 0.46 & 0.22 & 0.07 & 18 & 0.45 & 96 & -- & -- & 0.66 \\
+ & Framing & 96 & 0.35 & 0.26 & 0.08 & 39 & 0.52 & 92 & -- & -- & 0.89 \\
+ & All & 372 & 0.36 & 0.23 & 0.06 & 33 & 0.53 & 93 & -- & -- & 0.80 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+}
+\end{table}

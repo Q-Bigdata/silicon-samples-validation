@@ -1,0 +1,18 @@
+\begin{table}[H]
+\centering
+\caption{The frozen H1 test: slope of $\log\max(e_k, \text{floor})$ on rung with model fixed effects, and the supplementary contrast of R3--R6 with R0--R2, for different floors and with estimands with $B^2_k \le 0$ dropped. The prediction was a positive slope. In the positive-$B^2$-only row, the bootstrap holds the point-estimate subset ($k=1{,}761$) fixed and floors replicate draws with $B^2_{\mathrm{boot}} \le 0$ at $10^{-12}$, which shifts the bootstrap interval below the point estimate. Pooled $n_{\mathrm{eq}}$ with the positive part taken before averaging (main) versus the reciprocal of the mean signed $e_k$ written in the frozen plan, and the share of estimands with non-positive excess error: R0: 7.7 vs 7.7 (8\% non-positive); R2: 6.4 vs 6.4 (13\% non-positive); R3: 427.8 vs 468.8 (41\% non-positive); R4: 5.8 vs 5.8 (6\% non-positive); R5: 107.2 vs 124.0 (41\% non-positive); R6: 382.2 vs 388.0 (26\% non-positive).}\label{tab:h1}
+{\scriptsize
+\begin{adjustbox}{max width=\textwidth, max totalheight=0.8\textheight}
+\begin{tabular}{lrll}
+\toprule
+Variant & $k$ & Slope per rung & R3--R6 vs R0--R2 \\
+\midrule
+floor 1e-3 & 2,486 & $-$0.372 [$-$0.388, $-$0.345] & $-$2.31 [$-$2.37, $-$2.16] \\
+floor 1e-5 (main) & 2,486 & $-$0.548 [$-$0.599, $-$0.501] & $-$3.73 [$-$3.91, $-$3.45] \\
+floor 1e-7 & 2,486 & $-$0.675 [$-$0.785, $-$0.616] & $-$4.90 [$-$5.28, $-$4.53] \\
+positive B2 only & 1,761 & $-$0.446 [$-$0.953, $-$0.602] & $-$2.49 [$-$5.64, $-$4.18] \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+}
+\end{table}

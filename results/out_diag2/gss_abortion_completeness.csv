@@ -1,0 +1,5 @@
+model,parsed_gss_calls,std_sessions_failing_80pct_rule,complete_abortion_std,complete_abortion_lenient,alpha_lenient,patterns_lenient
+claude-sonnet-4-5-20250929,1400,0,700,700,0.8591897811092905,7
+claude-haiku-5-5,1400,0,700,700,0.2564118444504067,9
+claude-sonnet-5-5,1398,0,700,700,0.8743002906893246,5
+claude-opus-5-5,1399,6,653,699,0.8730665931523021,7

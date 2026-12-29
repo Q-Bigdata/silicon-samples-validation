@@ -1,0 +1,25 @@
+source,effect,share_outside,d_clipped
+Human,anch_sfny,0.0,0.9823084866977658
+GPT-6.2 Sol,anch_sfny,0.0,0.022872968121013623
+GPT-6.1 Terra,anch_sfny,0.0,0.04416031817160761
+GPT-6 Luna,anch_sfny,0.0,0.014556197167752374
+Gemini 4 Neon,anch_sfny,0.0,0.5722380009238428
+Gemini 4 Hydrogen,anch_sfny,0.0,0.30116933320492884
+Human,anch_chicago,0.0,1.3193136258666083
+GPT-6.2 Sol,anch_chicago,0.0,0.010874807469157052
+GPT-6.1 Terra,anch_chicago,0.0,0.0010656392039716967
+GPT-6 Luna,anch_chicago,0.0,0.0
+Gemini 4 Neon,anch_chicago,0.0,0.487375403869731
+Gemini 4 Hydrogen,anch_chicago,0.0,0.26908977551044144
+Human,anch_everest,0.0,1.4411434885341956
+GPT-6.2 Sol,anch_everest,0.0,5.4732674069780955e-06
+GPT-6.1 Terra,anch_everest,0.0,2.7366337034890478e-06
+GPT-6 Luna,anch_everest,0.0,8.269461340977739e-05
+Gemini 4 Neon,anch_everest,0.0,0.33916740344201457
+Gemini 4 Hydrogen,anch_everest,0.0,0.1487931062752727
+Human,anch_babies,0.0,1.5541827061259414
+GPT-6.2 Sol,anch_babies,0.0,0.013069333629493885
+GPT-6.1 Terra,anch_babies,0.0,0.0005871274018455294
+GPT-6 Luna,anch_babies,0.0,0.01390736898247389
+Gemini 4 Neon,anch_babies,0.0,0.6920075354845564
+Gemini 4 Hydrogen,anch_babies,0.0,0.3188777732063257

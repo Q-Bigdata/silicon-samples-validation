@@ -1,0 +1,5 @@
+model,party,race,sex,educ
+claude-sonnet-4-5-20250929,243,242,300,272
+claude-haiku-5-5,243,242,300,272
+claude-sonnet-5-5,243,242,300,272
+claude-opus-5-5,243,242,300,272

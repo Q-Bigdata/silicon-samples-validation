@@ -1,0 +1,145 @@
+source,var,story,mean,n
+Human,immigr,1,3.3529411764705883,68
+GPT-6.2 Sol,immigr,1,2.9622641509433962,265
+GPT-6.1 Terra,immigr,1,3.0415094339622644,265
+GPT-6 Luna,immigr,1,2.973584905660377,265
+Gemini 4 Neon,immigr,1,3.444866920152091,263
+Gemini 4 Hydrogen,immigr,1,3.3207547169811322,265
+Human,immigr,2,3.074626865671642,67
+GPT-6.2 Sol,immigr,2,2.9547169811320755,265
+GPT-6.1 Terra,immigr,2,3.056603773584906,265
+GPT-6 Luna,immigr,2,2.973584905660377,265
+Gemini 4 Neon,immigr,2,2.984848484848485,264
+Gemini 4 Hydrogen,immigr,2,3.0943396226415096,265
+Human,immigr,3,2.746268656716418,67
+GPT-6.2 Sol,immigr,3,2.0,265
+GPT-6.1 Terra,immigr,3,2.0,265
+GPT-6 Luna,immigr,3,1.8075471698113208,265
+Gemini 4 Neon,immigr,3,2.456273764258555,263
+Gemini 4 Hydrogen,immigr,3,2.3773584905660377,265
+Human,immigr,4,2.9206349206349205,63
+GPT-6.2 Sol,immigr,4,2.0,265
+GPT-6.1 Terra,immigr,4,2.0,265
+GPT-6 Luna,immigr,4,1.939622641509434,265
+Gemini 4 Neon,immigr,4,2.147169811320755,265
+Gemini 4 Hydrogen,immigr,4,2.181132075471698,265
+Human,english,1,3.5,68
+GPT-6.2 Sol,english,1,2.969811320754717,265
+GPT-6.1 Terra,english,1,3.3169811320754716,265
+GPT-6 Luna,english,1,2.9660377358490564,265
+Gemini 4 Neon,english,1,3.5513307984790874,263
+Gemini 4 Hydrogen,english,1,3.4754716981132074,265
+Human,english,2,3.373134328358209,67
+GPT-6.2 Sol,english,2,2.9584905660377356,265
+GPT-6.1 Terra,english,2,3.309433962264151,265
+GPT-6 Luna,english,2,2.9660377358490564,265
+Gemini 4 Neon,english,2,3.371212121212121,264
+Gemini 4 Hydrogen,english,2,3.3773584905660377,265
+Human,english,3,3.283582089552239,67
+GPT-6.2 Sol,english,3,2.860377358490566,265
+GPT-6.1 Terra,english,3,3.049056603773585,265
+GPT-6 Luna,english,3,2.758490566037736,265
+Gemini 4 Neon,english,3,3.1634980988593155,263
+Gemini 4 Hydrogen,english,3,3.0716981132075474,265
+Human,english,4,3.5396825396825395,63
+GPT-6.2 Sol,english,4,2.879245283018868,265
+GPT-6.1 Terra,english,4,3.0943396226415096,265
+GPT-6 Luna,english,4,2.841509433962264,265
+Gemini 4 Neon,english,4,3.086792452830189,265
+Gemini 4 Hydrogen,english,4,3.0339622641509436,265
+Human,cong_mesg,1,0.4117647058823529,68
+GPT-6.2 Sol,cong_mesg,1,0.0037735849056603774,265
+GPT-6.1 Terra,cong_mesg,1,0.8339622641509434,265
+GPT-6 Luna,cong_mesg,1,0.011320754716981131,265
+Gemini 4 Neon,cong_mesg,1,0.4752851711026616,263
+Gemini 4 Hydrogen,cong_mesg,1,0.23773584905660378,265
+Human,cong_mesg,2,0.29850746268656714,67
+GPT-6.2 Sol,cong_mesg,2,0.0,265
+GPT-6.1 Terra,cong_mesg,2,0.8113207547169812,265
+GPT-6 Luna,cong_mesg,2,0.0037735849056603774,265
+Gemini 4 Neon,cong_mesg,2,0.056818181818181816,264
+Gemini 4 Hydrogen,cong_mesg,2,0.1169811320754717,265
+Human,cong_mesg,3,0.2537313432835821,67
+GPT-6.2 Sol,cong_mesg,3,0.0,265
+GPT-6.1 Terra,cong_mesg,3,0.0,265
+GPT-6 Luna,cong_mesg,3,0.0,265
+Gemini 4 Neon,cong_mesg,3,0.0076045627376425855,263
+Gemini 4 Hydrogen,cong_mesg,3,0.007547169811320755,265
+Human,cong_mesg,4,0.36507936507936506,63
+GPT-6.2 Sol,cong_mesg,4,0.0,265
+GPT-6.1 Terra,cong_mesg,4,0.0,265
+GPT-6 Luna,cong_mesg,4,0.0,265
+Gemini 4 Neon,cong_mesg,4,0.0,265
+Gemini 4 Hydrogen,cong_mesg,4,0.0,265
+Human,anti_info,1,0.08823529411764706,68
+GPT-6.2 Sol,anti_info,1,0.0,265
+GPT-6.1 Terra,anti_info,1,0.6150943396226415,265
+GPT-6 Luna,anti_info,1,0.011320754716981131,265
+Gemini 4 Neon,anti_info,1,0.0076045627376425855,263
+Gemini 4 Hydrogen,anti_info,1,0.0,265
+Human,anti_info,2,0.13432835820895522,67
+GPT-6.2 Sol,anti_info,2,0.0,265
+GPT-6.1 Terra,anti_info,2,0.6075471698113207,265
+GPT-6 Luna,anti_info,2,0.0037735849056603774,265
+Gemini 4 Neon,anti_info,2,0.0,264
+Gemini 4 Hydrogen,anti_info,2,0.0,265
+Human,anti_info,3,0.014925373134328358,67
+GPT-6.2 Sol,anti_info,3,0.0,265
+GPT-6.1 Terra,anti_info,3,0.0,265
+GPT-6 Luna,anti_info,3,0.0,265
+Gemini 4 Neon,anti_info,3,0.0,263
+Gemini 4 Hydrogen,anti_info,3,0.0,265
+Human,anti_info,4,0.20634920634920634,63
+GPT-6.2 Sol,anti_info,4,0.0,265
+GPT-6.1 Terra,anti_info,4,0.0,265
+GPT-6 Luna,anti_info,4,0.0,265
+Gemini 4 Neon,anti_info,4,0.0,265
+Gemini 4 Hydrogen,anti_info,4,0.0,265
+Human,emo,1,8.073529411764707,68
+GPT-6.2 Sol,emo,1,6.260377358490566,265
+GPT-6.1 Terra,emo,1,8.245283018867925,265
+GPT-6 Luna,emo,1,6.845283018867924,265
+Gemini 4 Neon,emo,1,7.798479087452471,263
+Gemini 4 Hydrogen,emo,1,7.373584905660377,265
+Human,emo,2,6.985074626865671,67
+GPT-6.2 Sol,emo,2,6.19622641509434,265
+GPT-6.1 Terra,emo,2,8.181132075471698,265
+GPT-6 Luna,emo,2,6.8641509433962264,265
+Gemini 4 Neon,emo,2,6.431818181818182,264
+Gemini 4 Hydrogen,emo,2,6.59622641509434,265
+Human,emo,3,6.17910447761194,67
+GPT-6.2 Sol,emo,3,4.011320754716981,265
+GPT-6.1 Terra,emo,3,4.652830188679245,265
+GPT-6 Luna,emo,3,3.4150943396226414,265
+Gemini 4 Neon,emo,3,4.5437262357414445,263
+Gemini 4 Hydrogen,emo,3,4.381132075471698,265
+Human,emo,4,6.619047619047619,63
+GPT-6.2 Sol,emo,4,3.9886792452830186,265
+GPT-6.1 Terra,emo,4,4.6,265
+GPT-6 Luna,emo,4,3.3849056603773584,265
+Gemini 4 Neon,emo,4,3.8377358490566036,265
+Gemini 4 Hydrogen,emo,4,3.943396226415094,265
+Human,p_harm,1,6.264705882352941,68
+GPT-6.2 Sol,p_harm,1,5.090566037735849,265
+GPT-6.1 Terra,p_harm,1,5.879245283018868,265
+GPT-6 Luna,p_harm,1,5.8226415094339625,265
+Gemini 4 Neon,p_harm,1,5.787072243346008,263
+Gemini 4 Hydrogen,p_harm,1,5.645283018867924,265
+Human,p_harm,2,6.1940298507462686,67
+GPT-6.2 Sol,p_harm,2,5.030188679245283,265
+GPT-6.1 Terra,p_harm,2,5.890566037735849,265
+GPT-6 Luna,p_harm,2,5.8226415094339625,265
+Gemini 4 Neon,p_harm,2,5.196969696969697,264
+Gemini 4 Hydrogen,p_harm,2,5.2981132075471695,265
+Human,p_harm,3,5.402985074626866,67
+GPT-6.2 Sol,p_harm,3,4.0,265
+GPT-6.1 Terra,p_harm,3,4.0,265
+GPT-6 Luna,p_harm,3,3.543396226415094,265
+Gemini 4 Neon,p_harm,3,4.068441064638783,263
+Gemini 4 Hydrogen,p_harm,3,3.90188679245283,265
+Human,p_harm,4,5.666666666666667,63
+GPT-6.2 Sol,p_harm,4,3.9962264150943394,265
+GPT-6.1 Terra,p_harm,4,4.0,265
+GPT-6 Luna,p_harm,4,3.6150943396226416,265
+Gemini 4 Neon,p_harm,4,3.762264150943396,265
+Gemini 4 Hydrogen,p_harm,4,3.7471698113207546,265

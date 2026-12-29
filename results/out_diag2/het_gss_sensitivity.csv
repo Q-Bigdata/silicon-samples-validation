@@ -1,0 +1,53 @@
+model,variant,n,ratio
+claude-sonnet-4-5-20250929,all 15 groups,165,2.731231999653266
+claude-sonnet-4-5-20250929,non-redundant groups,99,2.768583131413724
+claude-sonnet-4-5-20250929,omit spend:spac,150,2.6700059553188935
+claude-sonnet-4-5-20250929,omit spend:envir,150,2.691073017942631
+claude-sonnet-4-5-20250929,omit spend:heal,150,2.735776530822776
+claude-sonnet-4-5-20250929,omit spend:city,150,2.8090321250153156
+claude-sonnet-4-5-20250929,omit spend:crime,150,2.7059557072077514
+claude-sonnet-4-5-20250929,omit spend:drug,150,2.273711858165871
+claude-sonnet-4-5-20250929,omit spend:educ,150,2.723474510633976
+claude-sonnet-4-5-20250929,omit spend:race,150,2.7104677443785636
+claude-sonnet-4-5-20250929,omit spend:arms,150,2.744945071251232
+claude-sonnet-4-5-20250929,omit spend:aid,150,2.7712322178495423
+claude-sonnet-4-5-20250929,omit spend:fare,150,3.2513649548628076
+claude-haiku-5-5,all 15 groups,165,3.3426451914639337
+claude-haiku-5-5,non-redundant groups,99,3.4417368013091396
+claude-haiku-5-5,omit spend:spac,150,3.2752593585819545
+claude-haiku-5-5,omit spend:envir,150,3.3145349484645314
+claude-haiku-5-5,omit spend:heal,150,3.34431994147721
+claude-haiku-5-5,omit spend:city,150,3.214853345788498
+claude-haiku-5-5,omit spend:crime,150,3.2736712485565693
+claude-haiku-5-5,omit spend:drug,150,3.5393190267409516
+claude-haiku-5-5,omit spend:educ,150,3.3006221849963944
+claude-haiku-5-5,omit spend:race,150,3.2660576211061314
+claude-haiku-5-5,omit spend:arms,150,3.366853663405281
+claude-haiku-5-5,omit spend:aid,150,3.27287225846372
+claude-haiku-5-5,omit spend:fare,150,3.6802899270945826
+claude-sonnet-5-5,all 15 groups,165,1.4918768034587582
+claude-sonnet-5-5,non-redundant groups,99,1.3680523982736223
+claude-sonnet-5-5,omit spend:spac,150,1.4803053365061793
+claude-sonnet-5-5,omit spend:envir,150,1.4837369931901632
+claude-sonnet-5-5,omit spend:heal,150,1.4945558147317306
+claude-sonnet-5-5,omit spend:city,150,1.3654648881362186
+claude-sonnet-5-5,omit spend:crime,150,1.5893975785506744
+claude-sonnet-5-5,omit spend:drug,150,1.5682592187493125
+claude-sonnet-5-5,omit spend:educ,150,1.4873278435001709
+claude-sonnet-5-5,omit spend:race,150,1.4859504331055247
+claude-sonnet-5-5,omit spend:arms,150,1.3574149837296323
+claude-sonnet-5-5,omit spend:aid,150,1.5165271619290663
+claude-sonnet-5-5,omit spend:fare,150,1.6351506989124158
+claude-opus-5-5,all 15 groups,165,2.0052431072147643
+claude-opus-5-5,non-redundant groups,99,1.9819883830167984
+claude-opus-5-5,omit spend:spac,150,1.9814514973257025
+claude-opus-5-5,omit spend:envir,150,1.9869326503434648
+claude-opus-5-5,omit spend:heal,150,2.0290890046143226
+claude-opus-5-5,omit spend:city,150,1.9960093251410744
+claude-opus-5-5,omit spend:crime,150,2.1575208252050917
+claude-opus-5-5,omit spend:drug,150,1.859415810241679
+claude-opus-5-5,omit spend:educ,150,1.9971261707282817
+claude-opus-5-5,omit spend:race,150,1.9758150179302987
+claude-opus-5-5,omit spend:arms,150,2.0661117343425164
+claude-opus-5-5,omit spend:aid,150,2.0293821575998687
+claude-opus-5-5,omit spend:fare,150,2.0092645743020263

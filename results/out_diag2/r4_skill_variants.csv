@@ -1,0 +1,21 @@
+model,variant,n,skill
+claude-sonnet-4-5-20250929,main (undefined dropped),77,-0.08691187195965777
+claude-sonnet-4-5-20250929,GSS restricted to 15 pairs defined in every model,71,-0.12507824988548943
+claude-sonnet-4-5-20250929,gss only,21,0.7492598413474921
+claude-sonnet-4-5-20250929,ml1 only,56,-1.5313173027742444
+claude-haiku-5-5,main (undefined dropped),71,0.4064864344242626
+claude-haiku-5-5,GSS restricted to 15 pairs defined in every model,71,0.4064864344242626
+claude-haiku-5-5,gss only,15,0.3382068137811266
+claude-haiku-5-5,ml1 only,56,0.5116480838370694
+claude-sonnet-5-5,main (undefined dropped),71,0.11232802412575671
+claude-sonnet-5-5,GSS restricted to 15 pairs defined in every model,71,0.11232802412575671
+claude-sonnet-5-5,gss only,15,0.7217161046659935
+claude-sonnet-5-5,ml1 only,56,-0.8262280937685176
+claude-opus-5-5,main (undefined dropped),71,-0.013449610448386107
+claude-opus-5-5,GSS restricted to 15 pairs defined in every model,71,-0.013449610448386107
+claude-opus-5-5,gss only,15,0.8677485004889001
+claude-opus-5-5,ml1 only,56,-1.370637098204735
+pooled,main (undefined dropped),290,0.10114766620951965
+pooled,GSS restricted to 15 pairs defined in every model,284,0.09507164955403591
+pooled,gss only,66,0.6715933426236647
+pooled,ml1 only,224,-0.8041336027276065

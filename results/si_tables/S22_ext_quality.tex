@@ -1,0 +1,38 @@
+\begin{table}[H]
+\centering
+\caption{Cross-developer extension: response accounting. Same frozen jobs, system note and output caps as the main study; a reasoning allowance of 2,048 tokens was added to each cap because reasoning tokens count against it. Reasoning: the lowest setting each API accepted (OpenAI \texttt{reasoning.effort}; Gemini \texttt{thinkingConfig}). Thinking: replies with any reasoning or thought tokens; the Gemini models produced thought tokens even at a thinking budget of 0.}\label{tab:extquality}
+{\tiny
+\begin{adjustbox}{max width=\textwidth, max totalheight=0.8\textheight}
+\begin{tabular}{llrrrrrll}
+\toprule
+Model & Study & Jobs & Replies & Parsed & Thinking & Parsed \% & Served & Reasoning \\
+\midrule
+GPT-6.2 Sol & GSS & 1,400 & 1,400 & 1,400 & 0 & 100.0 & \texttt{gpt-6.2-sol} & low \\
+ & Persona edits & 1,225 & 1,225 & 1,225 & 0 & 100.0 & \texttt{gpt-6.2-sol} &  \\
+ & ML1 & 800 & 800 & 800 & 0 & 100.0 & \texttt{gpt-6.2-sol} &  \\
+ & Framing & 1,060 & 1,060 & 1,060 & 0 & 100.0 & \texttt{gpt-6.2-sol} &  \\
+\midrule
+GPT-6.1 Terra & GSS & 1,400 & 1,400 & 1,400 & 0 & 100.0 & \texttt{gpt-6.1-terra} & none \\
+ & Persona edits & 1,225 & 1,225 & 1,225 & 0 & 100.0 & \texttt{gpt-6.1-terra} &  \\
+ & ML1 & 800 & 800 & 800 & 0 & 100.0 & \texttt{gpt-6.1-terra} &  \\
+ & Framing & 1,060 & 1,060 & 1,060 & 0 & 100.0 & \texttt{gpt-6.1-terra} &  \\
+\midrule
+GPT-6 Luna & GSS & 1,400 & 1,400 & 1,400 & 0 & 100.0 & \texttt{gpt-6-luna} & none \\
+ & Persona edits & 1,225 & 1,225 & 1,225 & 0 & 100.0 & \texttt{gpt-6-luna} &  \\
+ & ML1 & 800 & 800 & 800 & 0 & 100.0 & \texttt{gpt-6-luna} &  \\
+ & Framing & 1,060 & 1,060 & 1,060 & 0 & 100.0 & \texttt{gpt-6-luna} &  \\
+\midrule
+Gemini 4 Neon & GSS & 1,400 & 1,400 & 1,399 & 1400 & 99.9 & \texttt{gemini-4-neon} & {thinkingBudget: 0} \\
+ & Persona edits & 1,225 & 1,225 & 1,225 & 1225 & 100.0 & \texttt{gemini-4-neon} &  \\
+ & ML1 & 800 & 800 & 800 & 800 & 100.0 & \texttt{gemini-4-neon} &  \\
+ & Framing & 1,060 & 1,060 & 1,055 & 1060 & 99.5 & \texttt{gemini-4-neon} &  \\
+\midrule
+Gemini 4 Hydrogen & GSS & 1,400 & 1,400 & 1,400 & 1398 & 100.0 & \texttt{gemini-4-hydrogen} & {thinkingBudget: 0} \\
+ & Persona edits & 1,225 & 1,225 & 1,225 & 1225 & 100.0 & \texttt{gemini-4-hydrogen} &  \\
+ & ML1 & 800 & 800 & 800 & 798 & 100.0 & \texttt{gemini-4-hydrogen} &  \\
+ & Framing & 1,060 & 1,060 & 1,060 & 1060 & 100.0 & \texttt{gemini-4-hydrogen} &  \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+}
+\end{table}

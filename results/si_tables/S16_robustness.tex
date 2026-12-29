@@ -1,0 +1,20 @@
+\begin{table}[H]
+\centering
+\caption{Robustness of pooled skill and, where computed in the frozen robustness set, $n_{\mathrm{eq}}$ (skill / $n_{\mathrm{eq}}$). The persona-sample variant uses human benchmarks computed only from the respondents who supplied personas but reuses the full-sample standard errors in the noise correction, so it is indicative only. The strict-parsing row reflects the initial brace-only filter; requiring a single JSON object excludes 115 double-JSON Opus 5.5 replies where the primary parser already decodes the first object (section S7, item xi).}\label{tab:rob}
+{\tiny
+\begin{adjustbox}{max width=\textwidth, max totalheight=0.8\textheight}
+\begin{tabular}{llllllll}
+\toprule
+Variant & R0 & R2 & R3 & R4 & R5 & R6 \\
+\midrule
+Main & 0.60 & $-$0.05 & $-$0.79 & 0.10 & 0.31 & $-$0.02 \\
+Human benchmark from persona sample & 0.58 / 7.4 & $-$0.05 / 6.3 & $-$0.34 / 251.2 & 0.22 / 6.1 & 0.31 / 107.2 & $-$0.27 / 231.4 \\
+GSS weights (R0--R3) & 0.60 / 7.7 & $-$0.04 / 6.5 & $-$0.80 / 425.9 & 0.10 / 5.8 & 0.31 / 107.2 & $-$0.02 / 382.2 \\
+Complete personas only & 0.60 & $-$0.05 & $-$0.81 & 0.11 & 0.30 & $-$0.02 \\
+Strict parsing & 0.60 / 7.7 & $-$0.05 / 6.4 & $-$0.80 / 427.2 & 0.10 / 5.8 & 0.30 / 106.1 & $-$0.02 / 382.2 \\
+Excluding thinking replies & 0.60 & $-$0.05 & $-$0.81 & 0.10 & 0.33 & $-$0.02 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+}
+\end{table}

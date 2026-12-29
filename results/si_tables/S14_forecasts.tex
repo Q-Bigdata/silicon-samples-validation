@@ -1,0 +1,18 @@
+\begin{table}[H]
+\centering
+\caption{Silicon subgroup deviations and the models' group forecasts (143 group-by-item cells: 13 groups $\times$ 11 GSS items; groups exclude the middle age and ideology categories, for which no forecast was elicited). $b_{\mathrm{F}}$: precision-weighted coefficient on the forecast deviation (95\% bootstrap interval), $b_H$ on the human deviation; $\beta$: standardized coefficients; partial $R^2$ of the forecast; split-half reliability of the forecast deviations (replicates 1--2 against 3--4, Spearman--Brown); EIV: coefficient correcting the human regressor only (interval) and both regressors; item FE: with item fixed effects; joint permutation $P$: group labels permuted jointly across items (2,000 permutations); LOIO: change in held-out weighted squared error when each item's silicon deviations are predicted from the other ten items with the forecast added (positive = reduction); single: one forecast replicate instead of four. Boot: usable bootstrap replicates (Opus 5.5 had truncated all-adult forecasts in three replicates). Forecasts from other models (coefficient when another model's forecast is used): Sonnet 4.5: Haiku 5.5 0.00, Sonnet 5.5 $-$0.06, Opus 5.5 0.34; Haiku 5.5: Sonnet 4.5 0.04, Sonnet 5.5 $-$0.06, Opus 5.5 0.23; Sonnet 5.5: Sonnet 4.5 0.00, Haiku 5.5 0.00, Opus 5.5 0.02; Opus 5.5: Sonnet 4.5 0.11, Haiku 5.5 0.00, Sonnet 5.5 0.09. Unparsed forecast calls by model: Haiku 5.5 0, Opus 5.5 4, Sonnet 4.5 0, Sonnet 5.5 0.}\label{tab:forecast}
+{\tiny
+\begin{adjustbox}{max width=\textwidth, max totalheight=0.8\textheight}
+\begin{tabular}{lllrrrrlrrrrrr}
+\toprule
+Model & $b_{\mathrm{F}}$ & $b_H$ & $\beta_{\mathrm{F}}$ & $\beta_H$ & Partial $R^2$ & Reliab. & EIV (human) & EIV (both) & Item FE & Perm. $P$ & LOIO \% & Single & Boot \\
+\midrule
+Sonnet 4.5 & 0.23 [0.15, 0.25] & 0.84 & 0.27 & 0.35 & 0.09 & 0.91 & 0.22 [0.14, 0.25] & 0.26 & 0.30 & 0.004 & +6.6 & 0.17 & 500 \\
+Haiku 5.5 & 0.00 [$-$0.01, 0.02] & 0.70 & 0.01 & 0.25 & 0.00 & 0.83 & 0.00 [$-$0.02, 0.02] & 0.00 & 0.02 & 0.308 & -1.2 & $-$0.01 & 500 \\
+Sonnet 5.5 & 0.07 [0.02, 0.11] & 0.41 & 0.11 & 0.38 & 0.01 & 0.89 & 0.05 [$-$0.01, 0.09] & 0.07 & 0.15 & 0.009 & -1.7 & 0.03 & 500 \\
+Opus 5.5 & 0.19 [0.11, 0.25] & 0.92 & 0.19 & 0.58 & 0.06 & 0.83 & 0.18 [0.06, 0.25] & 0.22 & 0.28 & 0.003 & +4.9 & 0.11 & 342 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+}
+\end{table}

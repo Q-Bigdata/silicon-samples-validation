@@ -1,0 +1,29 @@
+\begin{table}[H]
+\centering
+\caption{R3 heterogeneity. Ratio of the standard deviations of silicon and human subgroup deviations $\tau_g - \tau$ in human-SD units with sampling noise removed from both (main), with noise removed from the human SD only as in the frozen plan, and in original outcome units (for scale comparison). Draws: bootstrap replicates with both corrected variances positive. $r$: precision-weighted correlation of silicon and human deviations. Sign: agreement for deviations significant in the human data (number). GSS sensitivity: range of the human-SD ratio with one non-redundant group per split and leaving out each spending item. Sign agreement by significance threshold: Sonnet 4.5 p$<$0.05 69\% (121), p$<$0.01 69\% (91), BH q$<$0.05 69\% (94); Haiku 5.5 p$<$0.05 54\% (121), p$<$0.01 58\% (91), BH q$<$0.05 57\% (94); Sonnet 5.5 p$<$0.05 74\% (121), p$<$0.01 76\% (91), BH q$<$0.05 74\% (94); Opus 5.5 p$<$0.05 72\% (121), p$<$0.01 71\% (91), BH q$<$0.05 71\% (94).}\label{tab:het}
+{\tiny
+\begin{adjustbox}{max width=\textwidth, max totalheight=0.8\textheight}
+\begin{tabular}{llrlllrrll}
+\toprule
+Model & Study & Cells & Ratio (main) & Ratio (plan) & Ratio (raw units) & Draws & $r$ & Sign (\%) & GSS sensitivity \\
+\midrule
+Sonnet 4.5 & GSS & 165 & 2.87 [2.45, 3.40] & 2.94 [2.57, 3.55] & 2.73 [2.35, 3.19] & 500 & 0.41 & 59 (44) & 2.27--3.25 \\
+ & ML1 & 144 & 1.48 [1.11, 1.81] & 1.56 [1.29, 1.95] & 0.73 [0.52, 1.00] & 500 & 0.20 & 77 (74) &  \\
+ & Framing & 32 & 0.92 [0.37, 4.64] & 0.97 [0.42, 5.08] & 1.55 [0.22, 2.70] & 381 & $-$0.15 & 33 (3) &  \\
+\midrule
+Haiku 5.5 & GSS & 165 & 3.42 [2.84, 4.04] & 3.61 [3.15, 4.45] & 3.34 [2.78, 3.92] & 500 & 0.40 & 55 (44) & 3.21--3.68 \\
+ & ML1 & 144 & 1.07 [0.80, 1.35] & 1.21 [1.11, 1.60] & 0.41 [0.00, 0.76] & 500 & 0.04 & 53 (74) &  \\
+ & Framing & 32 & 0.18 [0.00, 1.23] & 0.54 [0.28, 3.01] & 1.27 [0.00, 1.89] & 381 & $-$0.06 & 67 (3) &  \\
+\midrule
+Sonnet 5.5 & GSS & 165 & 1.46 [1.20, 1.78] & 1.57 [1.39, 2.00] & 1.49 [1.21, 1.80] & 500 & 0.33 & 73 (44) & 1.36--1.64 \\
+ & ML1 & 144 & 1.04 [0.78, 1.29] & 1.12 [0.97, 1.41] & 0.65 [0.47, 0.87] & 500 & 0.28 & 76 (74) &  \\
+ & Framing & 32 & 0.38 [0.12, 2.16] & 0.43 [0.19, 2.66] & 1.08 [0.14, 1.89] & 381 & $-$0.02 & 33 (3) &  \\
+\midrule
+Opus 5.5 & GSS & 165 & 2.01 [1.68, 2.39] & 2.09 [1.84, 2.56] & 2.01 [1.68, 2.36] & 500 & 0.60 & 73 (44) & 1.86--2.16 \\
+ & ML1 & 144 & 1.49 [1.22, 1.76] & 1.53 [1.32, 1.86] & 0.97 [0.79, 1.21] & 500 & 0.33 & 73 (74) &  \\
+ & Framing & 32 & 1.23 [0.53, 5.69] & 1.26 [0.55, 5.96] & 2.58 [0.39, 4.93] & 381 & 0.15 & 33 (3) &  \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+}
+\end{table}

@@ -1,0 +1,17 @@
+model,study,n_ok,n_thinking,unparsed_thinking,unparsed_nothinking,served
+claude-sonnet-4-5-20250929,gss,1400,0,0,0,claude-sonnet-4-5-20250929
+claude-sonnet-4-5-20250929,persona,1225,0,0,0,claude-sonnet-4-5-20250929
+claude-sonnet-4-5-20250929,ml1,661,0,0,1,claude-sonnet-4-5-20250929
+claude-sonnet-4-5-20250929,framing,1060,0,0,0,claude-sonnet-4-5-20250929
+claude-haiku-5-5,gss,1400,0,0,0,claude-haiku-5-5
+claude-haiku-5-5,persona,1225,0,0,0,claude-haiku-5-5
+claude-haiku-5-5,ml1,800,0,0,9,claude-haiku-5-5
+claude-haiku-5-5,framing,1060,0,0,104,claude-haiku-5-5
+claude-sonnet-5-5,gss,1400,3,2,0,claude-sonnet-5-5
+claude-sonnet-5-5,persona,1225,23,2,0,claude-sonnet-5-5
+claude-sonnet-5-5,ml1,800,14,3,0,claude-sonnet-5-5
+claude-sonnet-5-5,framing,1060,41,1,0,claude-sonnet-5-5
+claude-opus-5-5,gss,1400,52,1,0,claude-opus-5-5
+claude-opus-5-5,persona,1225,139,10,0,claude-opus-5-5
+claude-opus-5-5,ml1,800,73,0,0,claude-opus-5-5
+claude-opus-5-5,framing,1060,108,0,0,claude-opus-5-5

@@ -1,0 +1,31 @@
+{
+ "framing_meta": {
+  "prereg_rule_would_flip_emo": true,
+  "emo_flipped": false,
+  "flip_harm": false,
+  "r_emo_anx": -0.8906875752270363,
+  "r_harm_immigr": 0.5905953619848185,
+  "r_emo_immigr": 0.5565000318938513,
+  "emo_mean_T1": 8.073529411764707,
+  "emo_mean_T0": 6.593908629441624,
+  "anx_mean_T1": 2.235294117647059,
+  "anx_mean_T0": 2.736040609137056,
+  "english_share_favour_recoded": 0.879245283018868,
+  "r_english_immigr": 0.39687613802762167,
+  "r_english_emo": 0.30294020962101864,
+  "english_as_labelled": false
+ },
+ "N": {
+  "gss": 11067,
+  "ml1": 4845,
+  "fr": 265
+ },
+ "B": 500,
+ "models": [
+  "gpt-6.2-sol",
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "gemini-4-neon",
+  "gemini-4-hydrogen"
+ ]
+}

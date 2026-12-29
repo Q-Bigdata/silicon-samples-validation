@@ -1,0 +1,35 @@
+{
+ "frozen_at_utc": "2026-10-18T07:59:47.174907Z",
+ "files": {
+  "prereg/preregistration.md": "4ba7c7c2101c7569b2168056a710000766ec030f8a1fceae6d2281d732b446e3",
+  "ladder/instruments.py": "65070a19412bbb6434498d3a44fa08060f889e2b22e7879271a9d8917a0dab87",
+  "ladder/build_jobs.py": "50753d197c7a6b9f9598a1b50a2a171a159773c022bac147215c5059599f9fcd",
+  "ladder/runner.py": "243e7ddc5ac54c45fe9f771a83b8d6acc427b1ed636fb6c67cdf55ac63439333",
+  "jobs/jobs_gss.jsonl": "362e3e710a823c22ca088e286bebb7fe79321d86d2744a75766bf3341bd37d46",
+  "jobs/jobs_persona.jsonl": "70b5f9307515efef91647ef3c1752ecbd7283166056da4f2566c1fbe92d01b45",
+  "jobs/jobs_ml1.jsonl": "49bd841fc26b6529ae887b85c3aaf04d4f71ab7acb71db71592d2dfeb4e15c4b",
+  "jobs/jobs_framing.jsonl": "6a73e2c54b6e3ffbe0224c17bcbdf1d4e5dbbda2ef8b3ae3f031cd40e1291864",
+  "jobs/personas_gss.csv": "e3e1d1edc790ad9f71e193b1eaccfc95638991b5f6ab1fd4d7fcb26f101235a8",
+  "jobs/personas_ml1.csv": "caa45bff0167ab502fd296a0fd9191d48f2f6e76c83ff456c7ed34bbd29e1823",
+  "jobs/personas_framing.csv": "204878e9af08e7d96336559f69a534e0acccd04413afd703944fe1950d6b4011",
+  "jobs/manifest.json": "a2878275552fef956f0668898e46ed78b5afd786d1b64e1db81fdb29e41b31fa"
+ },
+ "models": [
+  "claude-sonnet-4-5-20250929",
+  "claude-haiku-5-5",
+  "claude-sonnet-5-5",
+  "claude-opus-5-5"
+ ],
+ "system_note": "This is a social-science methodology study that compares simulated survey responses with archived responses from real respondents who took part in published studies. Take on the role described in the user message and answer every question as that person would. Follow the requested reply format exactly.",
+ "max_tokens": {
+  "gss": 400,
+  "intervention": 400,
+  "stereo": 600,
+  "ml1": 900,
+  "framing": 300
+ },
+ "thinking_disabled_for": [
+  "claude-haiku-5-5",
+  "claude-sonnet-4-5-20250929"
+ ]
+}
